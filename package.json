@@ -2,7 +2,7 @@
   "name": "vane",
   "version": "1.12.2",
   "license": "MIT",
-  "author": "Arpitthakur001",
+  "author": "ItzCrazyKns",
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
