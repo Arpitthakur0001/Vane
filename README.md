@@ -1,5 +1,7 @@
 # Vane 🔍
 
+> **Project attribution:** This repository is derived from [Vane](https://github.com/ItzCrazyKns/Vane), originally created by [Kushagra Srivastava (@ItzCrazyKns)](https://github.com/ItzCrazyKns). The original MIT copyright and license notice are preserved in LICENSE. See [ATTRIBUTION.md](ATTRIBUTION.md) for project history.
+
 [![GitHub Repo stars](https://img.shields.io/github/stars/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/network/members)
 [![GitHub watchers](https://img.shields.io/github/watchers/ItzCrazyKns/Vane?style=social)](https://github.com/ItzCrazyKns/Vane/watchers)
